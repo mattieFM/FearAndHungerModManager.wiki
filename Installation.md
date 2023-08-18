@@ -1,4 +1,4 @@
-# Install
+# Manual Install Instructions
 
 -First Decompile Fear and Hunger.  
 -Download this repo.  
